@@ -44,7 +44,7 @@ My focus is on AI features that run reliably in production: retrieval-augmented 
 ### Selected Projects
 
 **[StockSense: News-Based Stock Price Prediction](https://stocksense.project.chamathkaushalya.com)**
-Sole developer and researcher. A seven-stage LLM agent pipeline processes financial news and feeds a containerised Python LightGBM model that predicts 7-day stock return direction. Includes a RAG layer for automatic company attribution. Achieved ROC AUC 0.568 on 8,422 samples across 21 companies, comparable to a published FinBERT benchmark (0.564).
+Sole developer and researcher. A seven-stage LLM agent pipeline processes financial news and feeds a containerised Python LightGBM model that predicts 7-day stock return direction. Includes a RAG layer for automatic company attribution. Achieved ROC AUC 0.568 on 8,422 samples across 21 companies, comparable to a published FinBERT + LSTM benchmark (0.562).
 <br/><sub>React · Node.js · Express · TypeScript · Python · LightGBM · PostgreSQL · Vector DB · Docker</sub>
 <br/><sub>[Backend](https://github.com/KaushalyaBLC/core-stocksense-backend) · [Frontend](https://github.com/KaushalyaBLC/stock-sense-frontend) · [Live demo](https://stocksense.project.chamathkaushalya.com)</sub>
 
