@@ -43,14 +43,15 @@ My focus is on AI features that run reliably in production: retrieval-augmented 
 
 ### Selected Projects
 
-**[StockSense: News-Based Stock Price Prediction](https://stock-sense-frontend-pied.vercel.app)**
+**[StockSense: News-Based Stock Price Prediction](https://stocksense.project.chamathkaushalya.com)**
 Sole developer and researcher. A seven-stage LLM agent pipeline processes financial news and feeds a containerised Python LightGBM model that predicts 7-day stock return direction. Includes a RAG layer for automatic company attribution. Achieved ROC AUC 0.568 on 8,422 samples across 21 companies, outperforming a published FinBERT benchmark (0.564).
 <br/><sub>React · Node.js · Express · TypeScript · Python · LightGBM · PostgreSQL · Vector DB · Docker</sub>
-<br/><sub>[Backend](https://github.com/KaushalyaBLC/core-stocksense-backend) · [Frontend](https://github.com/KaushalyaBLC/stock-sense-frontend) · [Live demo](https://stock-sense-frontend-pied.vercel.app)</sub>
+<br/><sub>[Backend](https://github.com/KaushalyaBLC/core-stocksense-backend) · [Frontend](https://github.com/KaushalyaBLC/stock-sense-frontend) · [Live demo](https://stocksense.project.chamathkaushalya.com)</sub>
 
-**[Destinova: AI Career Guidance Platform](https://github.com/KaushalyaBLC/Destinova_Backend)**
+**[Destinova: AI Career Guidance Platform](https://destinova.project.chamathkaushalya.com)**
 Team lead and full stack developer. Led a team of five from initial architecture to an on-schedule launch, and built the Express backend and Google Gemini integration that generates personalised career paths. Adopted by 50+ students within two weeks of launch.
 <br/><sub>React · Node.js · Express · MongoDB · Google Gemini API</sub>
+<br/><sub>[Backend](https://github.com/KaushalyaBLC/Destinova_Backend) · [Frontend](https://github.com/KaushalyaBLC/Destinova_Frontend) · [Live demo](https://destinova.project.chamathkaushalya.com)</sub>
 
 **[Sales Management System](https://github.com/KaushalyaBLC/CSK_Sales_Management)**
 Client project for a business with 60+ regular customers. Designed the PostgreSQL schema with Prisma and built the REST API and React interface, replacing a spreadsheet workflow. Reduced data-entry errors by approximately 80% and invoice preparation time by approximately 90%.
