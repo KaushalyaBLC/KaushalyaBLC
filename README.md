@@ -75,6 +75,5 @@ Built the knowledge-base ingestion pipeline and contributed to the hybrid retrie
 ### Certifications
 
 - Postman API Fundamentals Student Expert
-- HackerRank C (4-star)
 
 <p align="center"><sub>Available for remote collaboration. Feel free to reach out by email or LinkedIn.</sub></p>
